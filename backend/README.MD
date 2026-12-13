@@ -1,4 +1,4 @@
-# THEUTH 
+# THEUTH
 
 THEUTH, belirlenen web sitelerindeki içerik değişikliklerini izleyen bir Go REST API projesidir. Uygulama siteleri belirli aralıklarla kontrol eder, önceki ve yeni HTML metni arasındaki farkı oluşturur ve değişiklikleri Google Gemini API ile Türkçe olarak özetler.
 
