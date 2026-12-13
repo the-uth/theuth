@@ -39,7 +39,7 @@ func main() {
 	scheduler.Start()
 	defer scheduler.Stop()
 
-	app := fiber.New(fiber.Config{AppName: "Website Change Tracker"})
+	app := fiber.New(fiber.Config{AppName: "Backend Theuth"})
 	routes.Register(app, handlers.New(db, scraper, ai))
 	log.Printf("server listening on :%s", cfg.Port)
 	if err := app.Listen(":" + cfg.Port); err != nil {
